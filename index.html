@@ -155,6 +155,13 @@ body.pr{overflow:hidden}body.pr main{max-width:none;padding:0}
 .mq{flex:none;width:150px;text-align:center;font-size:17px;color:var(--soft);line-height:1.3}.mq svg{width:150px;height:150px;display:block;background:#fff;border-radius:14px;padding:6px;margin-bottom:4px}
 .lv{display:inline-block;background:#D2463C;color:#fff;border-radius:999px;padding:0 14px;font-size:17px;font-weight:700;margin-left:10px;vertical-align:middle;animation:tw 1.6s infinite}
 .mus{display:inline-flex;align-items:center;gap:12px;margin-left:12px;background:var(--card);border:3px solid var(--line);border-radius:999px;padding:5px 18px 5px 12px}.mub{font:inherit;font-size:20px;font-weight:700;border:0;background:none;color:var(--ink);display:inline-flex;align-items:center;gap:8px;cursor:pointer;padding:3px 4px}.mub svg{width:26px;height:26px}.mus input{width:150px;accent-color:#FF8A7A;cursor:pointer}
+.rfs .rfa{height:250px;overflow:hidden;border-radius:22px;margin:-4px -4px 14px}.rfs .rfa .av{border-radius:0}
+.rfs h1{font-size:26px;margin:10px 0 6px}.rfs>.soft{margin-bottom:14px}
+.rfs .rq{font-size:16px;padding:12px 14px;gap:12px;border-radius:18px;margin-bottom:10px;line-height:1.6;box-shadow:0 4px 0 rgba(0,0,0,.12)}.rfs .rq b.ob{width:32px;height:32px;line-height:32px;font-size:16px}
+.rfs .wt{font-size:15px;padding:12px 16px;margin-top:6px}.rfs .wt b{font-size:16px}.wt b{display:flex;align-items:center;gap:8px}
+.pcl{width:26px;height:26px;flex:none;animation:pcl 1.2s ease-in-out infinite;transform-origin:20% 80%}@keyframes pcl{0%,100%{transform:none}25%{transform:rotate(-14deg) translate(2px,-1px)}75%{transform:rotate(8deg) translate(-2px,1px)}}
+.rfs .hint{margin:14px 0 0;font-size:15px;background:var(--sea);border-radius:16px;padding:10px 14px}
+.rf .wt .pcl{width:30px;height:30px}.stg .rf h1{font-size:40px;margin:8px 0 4px}.stg .rf .lead2{font-size:22px;margin:0 0 14px;line-height:1.5}.stg .rf .rq{font-size:22px;padding:11px 16px;margin-bottom:11px;line-height:1.45}.stg .rf .wt{font-size:20px;line-height:1.45;padding:10px 18px}.stg .rf .wt b{font-size:21px}
 @keyframes sp{to{transform:rotate(360deg)}}
 .qrw{text-align:center;margin:10px 0}.qr{display:inline-block;background:#fff;padding:10px;border-radius:20px;border:4px solid var(--sea2)}.qr svg{display:block;width:min(260px,70vw);height:auto}
 .sc{width:100%;height:auto;border-radius:20px;display:block;margin-bottom:14px}
@@ -216,6 +223,10 @@ o:[["ต้องทำตาม เพราะถ้ายอมให้ค�
 ["ต้องทำตาม เพราะเขาก็กินอาหาร ใช้น้ำ และได้รับการดูแลจากทุกคนมาตลอด ก็เท่ากับยอมรับกฎไปแล้ว","locke","ล็อกบอกว่า ถ้าเราใช้ประโยชน์จากบ้านเมือง เท่ากับเรายอมรับกฎของบ้านเมืองแล้ว ถึงจะไม่ได้พูดออกมาก็ตาม"],
 ["ต้องทำตาม เพราะกฎนี้ทุกคนช่วยกันตัดสินเพื่อส่วนรวม การทำตามกฎแบบนี้ไม่ใช่การเสียอิสระ","rousseau","รุสโซบอกว่า กฎที่ทุกคนช่วยกันตั้งเพื่อส่วนรวม เป็นกฎของเราเอง การทำตามจึงเป็นอิสระที่แท้จริง"]]}
 ];
+var RQ=["ลองนึกถึงกฎในห้องเรียนของเรา กฎเหล่านั้นมาจากใคร และอะไรทำให้เรายอมทำตาม แม้บางข้อเราจะไม่ได้เป็นคนตั้งเอง","ถ้าห้องเราต้องตัดสินใจเรื่องสำคัญ ระหว่างให้หัวหน้าห้องตัดสินใจแทนทุกคน กับให้ทุกคนช่วยกันตัดสินใจ แบบไหนเหมาะกับห้องเรามากกว่า เพราะอะไร","ถ้าผลโหวตของห้องเป็นไปตามเสียงส่วนใหญ่ แต่ทำให้เพื่อนบางคนเสียเปรียบ ห้องควรยึดผลโหวตนั้นต่อไป หรือควรหาทางออกแบบอื่น และจะทำอย่างไร"],
+RL="เลือกคำถามที่สนใจ 1 ข้อ เขียนคำตอบลงกระดาษ แล้วส่งครูก่อนออกจากห้องนะ",RH="ในคำตอบ เขียนให้ครบ 3 อย่าง",
+RW=["1) ข้อที่เลือก","2) คำตอบของเรา พร้อมเหตุผลที่สนับสนุน","3) คำตอบนี้ใกล้เคียงแนวคิดของใคร ระหว่างฮอบส์ ล็อก และรุสโซ (เลือกได้มากกว่า 1 คน) และเพราะอะไร"],
+PCL='<svg class="pcl" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4.6L15.8 4.8a2 2 0 0 1 2.8 0l.6.6a2 2 0 0 1 0 2.8L8.6 18.8z" fill="#FFC857" stroke="#2F3E4E" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 20l1.2-4.6 3.4 3.4z" fill="#2F3E4E"/><path d="M14.4 6.2l3.4 3.4" stroke="#2F3E4E" stroke-width="1.6"/></svg>';
 var db=null,live=false,solo=false,rows=[],ss={phase:"lobby",i:0,round:0},isT=location.hash==="#teacher",isP=location.hash==="#present",ctl=true,st={name:"",pick:{},round:null},app=document.getElementById("app"),
 sid=(function(){try{var x=sessionStorage.getItem("sid");if(!x){x=Math.random().toString(36).slice(2,9);sessionStorage.setItem("sid",x)}return x}catch(e){return Math.random().toString(36).slice(2,9)}})();
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
@@ -256,6 +267,8 @@ function sv(){
     b.onclick=function(){st.pick[i]=k;save(sid+"_"+i,{name:st.name,stage:i,choice:k});sv()};c.appendChild(b)})}}
  else if(p==="r"){var d=dist(i),t=d.reduce(function(a,m){return a+m.length},0),mx=0;d.forEach(function(m,k){if(m.length>d[mx].length)mx=k});var pk2=st.pick[i];
   c.innerHTML='<span class="hour">'+S[i].h+" · สรุปผลโหวต</span><p class=\"q\">"+S[i].q+"</p>"+bars(i,false)+'<div class="story">'+(t?'ห้องเลือกข้อ '+"ABC"[mx]+' มากที่สุด ('+d[mx].length+' จาก '+t+' คน) · ':'')+(pk2!=null?'คุณเลือกข้อ '+"ABC"[pk2]:'คุณยังไม่ได้ตอบข้อนี้')+'</div><p class="soft">รอครูไปด่านถัดไป</p>'}
+ else if(p==="ref"){var a3=Object.keys(st.pick).map(function(k){return{stage:+k,choice:st.pick[k]}});c.className="card rfs";
+  c.innerHTML='<div class="rfa">'+cls()+'</div><span class="badge">ภารกิจสุดท้ายของวันนี้</span><h1>เกาะของเราอยู่ใกล้ตัวกว่าที่คิด</h1><p class="soft">'+RL+'</p>'+RQ.map(function(q,k){return '<div class="rq pop f'+k+'" style="animation-delay:'+(.4+k*.3)+'s"><b class="ob">'+(k+1)+'</b><span>'+q+'</span></div>'}).join("")+'<div class="wt pop" style="animation-delay:1.4s"><b>'+PCL+' '+RH+'</b>'+RW.map(function(x){return "<span>"+x+"</span>"}).join("")+'</div>'+(a3.length?'<p class="hint pop" style="animation-delay:1.8s">ตัวช่วยคิด: จากคำตอบบนเกาะ คุณคิดใกล้เคียง <b>'+T[best(scores(a3))].n+'</b> มากที่สุด</p>':'')}
  else{var a=Object.keys(st.pick).map(function(k){return{stage:+k,choice:st.pick[k]}}),sc=scores(a),t=T[best(sc)];
   c.innerHTML='<div class="hero"><span class="badge">ผลของ '+esc(st.name)+'</span><h1>คุณคิดเหมือน<br>'+t.n+'</h1><p class="soft">'+t.c+'</p></div>'+["hobbes","locke","rousseau"].map(function(x){return '<div class="bar"><span>'+T[x].n+'</span><div><i style="width:'+sc[x]/S.length*100+'%;background:var(--coral)"></i></div><span>'+sc[x]+'/'+S.length+'</span></div>'}).join("")+'<h2>เฉลยแนวคิด</h2>'+S.map(function(x,k){return bars(k,false,true)}).join("")}
  app.innerHTML="";app.appendChild(c);scrollTo(0,0)}
@@ -495,7 +508,7 @@ function fsNo(){var t=document.createElement("div");t.className="fst";t.textCont
 function fit(){var g=document.querySelector(".stg");if(g){var F=fsOn();g.style.transform="scale("+(F?Math.min(innerWidth/1600,innerHeight/900):Math.min(innerWidth/1640,innerHeight/940))+")";g.style.borderRadius=F?"0":"";g.style.boxShadow=F?"none":""}}
 function joined(){return cur().filter(function(r){return r.stage===-1}).length}
 function liveN(){if(!live)return;S.forEach(function(s,k){P.n[k]=dist(k).map(function(m){return m.length})})}
-function sync(){if(!live||!ctl)return;var p=P.phase,t=p==="lobby"?{phase:"lobby",i:0}:p==="q"?{phase:"s",i:P.i}:p==="r"?{phase:"q",i:P.i}:{phase:"end",i:S.length-1};if(t.phase!==ss.phase||t.i!==ss.i){ss.phase=t.phase;ss.i=t.i;setS(t)}}
+function sync(){if(!live||!ctl)return;var p=P.phase,t=p==="lobby"?{phase:"lobby",i:0}:p==="q"?{phase:"s",i:P.i}:p==="r"?{phase:"q",i:P.i}:p==="ref"?{phase:"ref",i:0}:{phase:"end",i:S.length-1};if(t.phase!==ss.phase||t.i!==ss.i){ss.phase=t.phase;ss.i=t.i;setS(t)}}
 function lobU(){var e=document.querySelector(".lq .jn");if(e){var v=joined();if(e.textContent!==String(v)){e.textContent=v;e.classList.remove("bump");void e.offsetWidth;e.classList.add("bump")}}}
 function pv(){liveN();sync();pv.upd=null;
  document.body.className="pr";clearInterval(pv.tm);if(!pv.r){pv.r=1;addEventListener("resize",fit);document.addEventListener("fullscreenchange",function(){setTimeout(fit,50);var x=document.querySelector(".fsb");if(x)x.textContent=fsOn()?"ออกจากเต็มจอ":"เต็มจอ"});addEventListener("keydown",function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName))return;if(e.key==="ArrowLeft"){var x=document.querySelector(".bkb");if(x&&!x.disabled)x.click();return}if(e.key==="ArrowRight"){var y=document.querySelector(".sbar .go");if(y)y.click();return}if((e.key==="f"||e.key==="F")&&!e.metaKey&&!e.ctrlKey&&!e.altKey)fsTog();if((e.key==="m"||e.key==="M")&&!e.metaKey&&!e.ctrlKey&&!e.altKey)MU.toggle()});var gi=function(e){if(e.target&&e.target.closest&&e.target.closest(".mus"))return;if(MU.st.on)MU.init()};addEventListener("pointerdown",gi,true);addEventListener("keydown",gi,true)}
@@ -507,11 +520,8 @@ function pv(){liveN();sync();pv.upd=null;
  else if(p==="cx"){var tk2=TH[P.t].k,pn=cxp(tk2),cc=["#FF8A7A","#6CC3D5","#FFC857"];lab=P.t<2?"นักคิดคนถัดไป":"สะท้อนคิด";c.className="stg cx";L.className="cxh";R.className="cxp";
   L.innerHTML='<span class="badge">แนวคิดในภาพ</span><h1>'+T[tk2].n+'</h1><p>'+T[tk2].c+'</p>';
   R.innerHTML=pn.map(function(x,j){return (j?'<div class="arw">→</div>':'')+'<div class="pn pop" style="animation-delay:'+(.3+j*.9)+'s">'+x[0]+'<div class="cap"><b style="background:'+cc[j]+'">'+(j+1)+'</b><span>'+x[1]+'</span></div></div>'}).join("")}
- else if(p==="ref"){lab="เริ่มใหม่";L.innerHTML=cls();R.className="rf";var qs=["กฎของห้องเรียนเรา ใครเป็นคนตั้ง แล้วทำไมเราต้องทำตาม?","เลือกประธานนักเรียนแล้วให้ตัดสินแทน หรือให้ทุกคนในห้องช่วยกันตัดสิน แบบไหนดีกว่า?","ถ้าห้องโหวตแล้วคนส่วนใหญ่ชนะ แต่ทำให้เพื่อนบางคนเสียเปรียบ ห้องควรทำยังไง?"];
-  R.innerHTML='<span class="badge">เขียนสะท้อนคิด แล้วส่งครู</span><h1>เกาะของเราอยู่ใกล้ตัวกว่าที่คิด</h1><p class="lead2">เลือก 1 ข้อ เขียนสะท้อนคิดลงกระดาษ แล้วส่งครูก่อนออกจากห้อง</p>'+qs.map(function(q,k){return '<div class="rq pop f'+k+'" style="animation-delay:'+(.3+k*.25)+'s"><b class="ob">'+(k+1)+'</b><span>'+q+'</span></div>'}).join("")+'<div class="wt"><b>เขียนให้ครบ 3 อย่าง</b><span>1) ข้อที่เลือก</span><span>2) คำตอบของฉัน และเหตุผล</span><span>3) คำตอบนี้ตรงกับแนวคิดของใคร: ฮอบส์ / ล็อก / รุสโซ (ตอบได้มากกว่า 1 คน)</span></div><div class="tmr"><span class="tt">5:00</span><button class="tgo">เริ่มจับเวลา</button><button class="trs">รีเซ็ต</button></div>';
-  var left=300,tt=R.querySelector(".tt"),tg=R.querySelector(".tgo"),run=false,show=function(){tt.textContent=Math.floor(left/60)+":"+("0"+left%60).slice(-2)};
-  tg.onclick=function(){if(run){clearInterval(pv.tm);run=false;tg.textContent="เริ่มจับเวลา";return}if(left<=0)return;run=true;tg.textContent="หยุด";pv.tm=setInterval(function(){left--;show();if(left<=0){clearInterval(pv.tm);run=false;tg.textContent="เริ่มจับเวลา";tt.classList.add("done");MU.chime();var bb=tt.getBoundingClientRect();boom(bb.left+bb.width/2,bb.top,50)}},1000)};
-  R.querySelector(".trs").onclick=function(){clearInterval(pv.tm);run=false;left=300;tt.classList.remove("done");tg.textContent="เริ่มจับเวลา";show()}}
+ else if(p==="ref"){lab="เริ่มใหม่";L.innerHTML=cls();R.className="rf";
+  R.innerHTML='<span class="badge">เขียนสะท้อนคิด แล้วส่งครู</span><h1>เกาะของเราอยู่ใกล้ตัวกว่าที่คิด</h1><p class="lead2">'+RL+'</p>'+RQ.map(function(q,k){return '<div class="rq pop f'+k+'" style="animation-delay:'+(.3+k*.25)+'s"><b class="ob">'+(k+1)+'</b><span>'+q+'</span></div>'}).join("")+'<div class="wt pop" style="animation-delay:1.1s"><b>'+PCL+' '+RH+'</b>'+RW.map(function(x){return "<span>"+x+"</span>"}).join("")+'</div>'}
  else{lab="ไปหน้านักคิด";var tot={hobbes:0,locke:0,rousseau:0},tk=["hobbes","locke","rousseau"];
   S.forEach(function(st2,k){st2.o.forEach(function(o,m){tot[o[1]]+=P.n[k][m]})});
   var od=tk.slice().sort(function(x,y){return tot[y]-tot[x]}),mx=Math.max(1,tot[od[0]]),arr=[od[1],od[0],od[2]],any=tot[od[0]]>0,cl=["#FF8A7A","#6CC3D5","#FFC857"];
@@ -537,14 +547,14 @@ function pv(){liveN();sync();pv.upd=null;
 function tv(){
  var c=el("div","card tv"),p=ss.phase,i=ss.i,j=cur().filter(function(r){return r.stage===-1}),h="",lab;
  if(p==="lobby"){lab="เริ่มด่านที่ 1";h=scene(-1)+'<h1>เกาะร้าง 72 ชั่วโมง</h1>'+qr()+'<p class="soft">นักเรียนเข้าห้องแล้ว</p><div class="big">'+j.length+' คน</div><div class="chips">'+ids(j)+'</div>'}
- else if(p==="q"){var s=S[i],n=cur().filter(function(r){return r.stage===i}).length;lab="เฉลยผลโหวต";
+ else if(p==="q"||p==="s"){var s=S[i],n=cur().filter(function(r){return r.stage===i}).length;lab="เฉลยผลโหวต";
   h=scene(i)+'<span class="hour">'+s.h+" · "+s.t+'</span><div class="story">'+s.story+'</div><p class="q">'+s.q+'</p>'+s.o.map(function(o,k){return '<div class="kb k'+k+'" style="cursor:default"><b>'+"ABC"[k]+'</b><span>'+o[0]+'</span></div>'}).join("")+'<p class="soft">ตอบแล้ว '+n+' จาก '+j.length+' คน</p>'}
  else if(p==="r"){lab=i<S.length-1?"ไปด่านที่ "+(i+2):"สรุปและเฉลยแนวคิด";h='<span class="hour">'+S[i].h+" · ผลโหวตของห้อง</span><p class=\"q\">"+S[i].q+"</p>"+bars(i,true)}
  else{lab="เริ่มรอบใหม่";var by={};cur().forEach(function(r){if(r.stage>=0){(by[r.sid]||(by[r.sid]={name:r.name,a:[]})).a.push(r)}});
   var L=Object.keys(by).map(function(k){return{name:by[k].name,t:best(scores(by[k].a))}});
   h='<h1>เฉลยแนวคิดและสรุปผล</h1>'+S.map(function(x,k){return '<p class="q">'+S[k].h+" · "+S[k].t+"</p>"+bars(k,false,true)}).join("")+'<h2>นักเรียนแต่ละคนใกล้เคียงนักคิดคนใด</h2><p class="soft">ตอบแล้ว '+L.length+' คน</p>'+["hobbes","locke","rousseau"].map(function(t){var m=L.filter(function(x){return x.t===t});return '<div class="ro"><div class="bar"><span><b>'+T[t].n+'</b> · '+T[t].s+'</span><div><i style="width:'+(L.length?m.length/L.length*100:0)+'%;background:var(--coral)"></i></div><span>'+m.length+' คน</span></div><div class="chips">'+ids(m)+'</div></div>'}).join("")}
  c.innerHTML=h;
- var d=el("div","ctl",'<span class="pill">'+({lobby:"ห้องรอ",q:"กำลังตอบด่านที่ "+(i+1),r:"เฉลยด่านที่ "+(i+1),end:"จบกิจกรรม"})[p]+'</span>');
+ var d=el("div","ctl",'<span class="pill">'+({lobby:"ห้องรอ",q:"กำลังตอบด่านที่ "+(i+1),r:"เฉลยด่านที่ "+(i+1),end:"จบกิจกรรม",s:"เรื่องราวด่านที่ "+(i+1),ref:"สะท้อนคิด"})[p]+'</span>');
  if(ctl){var b=el("button","go",lab);b.onclick=nxt;d.appendChild(b)}else d.appendChild(el("span","soft","โหมดดูอย่างเดียว"));
  c.appendChild(d);app.innerHTML="";app.appendChild(c)}
 if(isP)pv();else if(isT)msg("กำลังเชื่อมต่อ","รอสักครู่");else home();
@@ -562,7 +572,7 @@ if(window.firebase&&cfg&&cfg.apiKey&&cfg.databaseURL&&/^https:/.test(cfg.databas
   if(isT||isP)ctl=!!ok;db=true;solo=false;clearTimeout(tm);
   fdb.ref("state").on("value",function(x){var v=x.val()||{};ss={phase:v.phase||"lobby",i:v.i||0,round:v.round||0};listenRows();
    if(!isT&&!isP&&st.name&&st.round!==ss.round){st.pick={};join()}
-   if(isP){if(!live){live=true;if(ss.phase==="s"||ss.phase==="q"||ss.phase==="r"){P.phase=ss.phase==="s"?"q":"r";P.i=ss.i}else if(ctl){ss.round=Date.now();ss.phase="lobby";ss.i=0;setS({phase:"lobby",i:0});listenRows()}pv()}return}render()},function(){})
+   if(isP){if(!live){live=true;if(ss.phase==="s"||ss.phase==="q"||ss.phase==="r"){P.phase=ss.phase==="s"?"q":"r";P.i=ss.i}else if(ss.phase==="ref"){P.phase="ref";P.t=2}else if(ss.phase==="end"){P.phase="end"}else if(ctl){ss.round=Date.now();ss.phase="lobby";ss.i=0;setS({phase:"lobby",i:0});listenRows()}pv()}return}render()},function(){})
  }).catch(function(e){console.error(e)})}catch(e){console.error(e)}}
 </script>
 </body>
