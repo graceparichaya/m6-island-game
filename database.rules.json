@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "secret": { ".read": false, ".write": false },
+    "teacher": {
+      ".read": false,
+      ".write": "auth != null && newData.child('pin').val() === root.child('secret/pin').val()",
+      ".validate": "newData.child('uid').val() === auth.uid"
+    },
+    "state": {
+      ".read": true,
+      ".write": "auth != null && root.child('teacher/uid').val() === auth.uid",
+      ".validate": "newData.hasChildren(['phase', 'i', 'round'])"
+    },
+    "answers": {
+      ".read": true,
+      "$round": {
+        "$uid": {
+          ".write": "auth != null && auth.uid === $uid",
+          "name": { ".validate": "newData.isString() && newData.val().length <= 24" },
+          "p": {
+            "$stage": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 2" }
+          },
+          "$other": { ".validate": false }
+        }
+      }
+    }
+  }
+}
